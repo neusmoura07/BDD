@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module type="JAVA_MODULE" version="4">
+  <component name="NewModuleRootManager" inherit-compiler-output="true">
+    <exclude-output />
+    <content url="file://$MODULE_DIR$">
+      <sourceFolder url="file://$MODULE_DIR$/src" isTestSource="false" />
+    </content>
+    <orderEntry type="inheritedJdk" />
+    <orderEntry type="sourceFolder" forTests="false" />
+    <orderEntry type="library" name="jbehave.core" level="project" />
+    <orderEntry type="library" name="io.cucumber.junit.platform.engine" level="project" />
+    <orderEntry type="library" name="io.cucumber.java" level="project" />
+    <orderEntry type="library" name="junit" level="project" />
+    <orderEntry type="library" name="io.cucumber.junit" level="project" />
+    <orderEntry type="library" name="jbehave.core1" level="project" />
+    <orderEntry type="library" name="net.serenity.bdd.core" level="project" />
+    <orderEntry type="library" name="assertj.core" level="project" />
+    <orderEntry type="library" name="spockframework.spock.core" level="project" />
+    <orderEntry type="library" name="junit.platform.launcher" level="project" />
+    <orderEntry type="library" name="apache.groovy" level="project" />
+    <orderEntry type="library" name="spockframework.spock.core1" level="project" />
+    <orderEntry type="library" name="apache.groovy1" level="project" />
+    <orderEntry type="library" name="spockframework.spock.core2" level="project" />
+    <orderEntry type="library" name="assertj.core1" level="project" />
+    <orderEntry type="library" name="springframework.spring.test" level="project" />
+    <orderEntry type="library" name="springframework.spring.webmvc" level="project" />
+    <orderEntry type="library" name="io.cucumber.spring" level="project" />
+    <orderEntry type="library" name="glassfish.jersey.core.client" level="project" />
+    <orderEntry type="library" name="javax.ws.rs.api" level="project" />
+    <orderEntry type="library" name="hamcrest.library" level="project" />
+    <orderEntry type="library" name="assertj.core2" level="project" />
+    <orderEntry type="library" name="mockito.core" level="project" />
+    <orderEntry type="library" name="mockito.junit.jupiter" level="project" />
+  </component>
+</module>
